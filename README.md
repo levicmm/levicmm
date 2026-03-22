@@ -10,7 +10,7 @@ Atualmente, contribuo com o **Departamento de Engenharia de Teleinformática (DE
 Meu principal interesse reside na área de **Sistemas Elétricos de Potência (SEP)**. Busco aprofundar conhecimentos em estabilidade de rede e sistemas de energia modernos.
 
 ### 🛠️ No que estou trabalhando agora:
-* **Aprofundando:** Análise de circuitos e sistemas de controle.
+* **Aprofundando:** Análise de circuitos e sistemas elétricos de potência.
 * **Estudando:** Linguagem **Julia** para simulações aplicadas à engenharia.
 * **Ferramentas:** LaTeX para documentação técnica e Git para versionamento.
 
