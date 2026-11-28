@@ -7,7 +7,7 @@ Atualmente, contribuo com o **Departamento de Engenharia de Teleinformática (DE
 * ⚡ **[Monitoria de Circuitos Eletrônicos e Sinais e Sistemas](https://github.com/levicmm/monitoria-ufc)**: Repositório central com listas de exercícios, gabaritos detalhados e documentação técnica em LaTeX.
 
 ### ⚡ Interesses e Foco Profissional
-Meu principal interesse reside na área de **Sistemas Elétricos de Potência (SEP) e Eledtrônica de Potência**. Busco aprofundar conhecimentos em estabilidade de rede e sistemas de energia modernos.
+Meu principal interesse reside na área de **Sistemas Elétricos de Potência (SEP) e Eletrônica de Potência**. Busco aprofundar conhecimentos em estabilidade de rede e sistemas de energia modernos.
 
 ### 🛠️ No que estou trabalhando agora:
 * **Aprofundando:** Análise de circuitos e sistemas elétricos/eletrônica de potência.
